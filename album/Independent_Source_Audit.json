@@ -1,0 +1,590 @@
+{
+  "album": "Procyon_48_Short_Ramps_2026-11-29",
+  "sessions": 48,
+  "source_records": 514,
+  "frequency_transitions_30_seconds": 184,
+  "flat_sessions": 8,
+  "waveform_pairs": 24,
+  "checks": 7824,
+  "failures": [],
+  "all_passed": true,
+  "session_summary": [
+    {
+      "session": 1,
+      "records": 18,
+      "seconds": 3600.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 2,
+      "records": 14,
+      "seconds": 2700.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 3,
+      "records": 20,
+      "seconds": 4500.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 4,
+      "records": 10,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 5,
+      "records": 9,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 6,
+      "records": 11,
+      "seconds": 2100.0,
+      "palette": [
+        110,
+        0,
+        255
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 7,
+      "records": 12,
+      "seconds": 2100.0,
+      "palette": [
+        141,
+        255,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 8,
+      "records": 10,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        81
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 9,
+      "records": 10,
+      "seconds": 1500.0,
+      "palette": [
+        0,
+        0,
+        255
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 10,
+      "records": 10,
+      "seconds": 1800.0,
+      "palette": [
+        110,
+        0,
+        255
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 11,
+      "records": 10,
+      "seconds": 1500.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 12,
+      "records": 8,
+      "seconds": 900.0,
+      "palette": [
+        0,
+        0,
+        255
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 13,
+      "records": 9,
+      "seconds": 600.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 14,
+      "records": 8,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 15,
+      "records": 12,
+      "seconds": 1200.0,
+      "palette": [
+        110,
+        0,
+        255
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 16,
+      "records": 13,
+      "seconds": 3600.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 17,
+      "records": 13,
+      "seconds": 3600.0,
+      "palette": [
+        110,
+        0,
+        255
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 18,
+      "records": 13,
+      "seconds": 3600.0,
+      "palette": [
+        0,
+        0,
+        255
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 19,
+      "records": 13,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        0,
+        255
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 20,
+      "records": 13,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 0,
+      "flat": false
+    },
+    {
+      "session": 21,
+      "records": 18,
+      "seconds": 3600.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 22,
+      "records": 14,
+      "seconds": 2700.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 23,
+      "records": 20,
+      "seconds": 4500.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 24,
+      "records": 10,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 25,
+      "records": 9,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 26,
+      "records": 11,
+      "seconds": 2100.0,
+      "palette": [
+        110,
+        0,
+        255
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 27,
+      "records": 12,
+      "seconds": 2100.0,
+      "palette": [
+        141,
+        255,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 28,
+      "records": 10,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        81
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 29,
+      "records": 10,
+      "seconds": 1500.0,
+      "palette": [
+        0,
+        0,
+        255
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 30,
+      "records": 10,
+      "seconds": 1800.0,
+      "palette": [
+        110,
+        0,
+        255
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 31,
+      "records": 10,
+      "seconds": 1500.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 32,
+      "records": 8,
+      "seconds": 900.0,
+      "palette": [
+        0,
+        0,
+        255
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 33,
+      "records": 9,
+      "seconds": 600.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 34,
+      "records": 8,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 35,
+      "records": 12,
+      "seconds": 1200.0,
+      "palette": [
+        110,
+        0,
+        255
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 36,
+      "records": 13,
+      "seconds": 3600.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 37,
+      "records": 13,
+      "seconds": 3600.0,
+      "palette": [
+        110,
+        0,
+        255
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 38,
+      "records": 13,
+      "seconds": 3600.0,
+      "palette": [
+        0,
+        0,
+        255
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 39,
+      "records": 13,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        0,
+        255
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 40,
+      "records": 13,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 1,
+      "flat": false
+    },
+    {
+      "session": 41,
+      "records": 3,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 0,
+      "flat": true
+    },
+    {
+      "session": 42,
+      "records": 3,
+      "seconds": 1800.0,
+      "palette": [
+        0,
+        255,
+        0
+      ],
+      "waveform": 1,
+      "flat": true
+    },
+    {
+      "session": 43,
+      "records": 6,
+      "seconds": 3600.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 0,
+      "flat": true
+    },
+    {
+      "session": 44,
+      "records": 6,
+      "seconds": 3600.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 1,
+      "flat": true
+    },
+    {
+      "session": 45,
+      "records": 6,
+      "seconds": 3600.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 0,
+      "flat": true
+    },
+    {
+      "session": 46,
+      "records": 6,
+      "seconds": 3600.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 1,
+      "flat": true
+    },
+    {
+      "session": 47,
+      "records": 6,
+      "seconds": 3600.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 0,
+      "flat": true
+    },
+    {
+      "session": 48,
+      "records": 6,
+      "seconds": 3600.0,
+      "palette": [
+        255,
+        0,
+        0
+      ],
+      "waveform": 1,
+      "flat": true
+    }
+  ],
+  "scope": "Independent editable-binary decoding against original max-level reference. Does not verify official compilation, device transfer, or physical output."
+}

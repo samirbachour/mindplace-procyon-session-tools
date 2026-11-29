@@ -1,0 +1,16 @@
+{
+  "pdf": "album/Procyon_48_Session_Short_Ramp_Guide.pdf",
+  "manifest": "album/Manifest.json",
+  "pages": 2,
+  "page_size": "US Letter",
+  "all_48_console_numbers_present": true,
+  "main_profiles": 20,
+  "flat_pairs": 4,
+  "page_2_content_bottom": 84.19999999999982,
+  "exact_transition_entries_verified": 92,
+  "visual_review": "Both final page renders inspected; no clipping, collisions, or unreadable symbols found.",
+  "pdf_bytes": 51460,
+  "pdf_sha256": "5e51f2e2edec7253234f40946a69f53ed74157a2bbf16942a490991d8dc8f52c",
+  "source_manifest_sha256": "5403c80b1be786773f96ba09e602eeb4ed0d3fcf5232afa4541ddffd59ab850d",
+  "source_manifest_hash_note": "Original manifest SHA-256 before redaction of the workstation path; the public manifest has identical session data."
+}

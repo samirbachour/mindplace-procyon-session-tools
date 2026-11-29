@@ -1,0 +1,35 @@
+{
+  "result": "passed",
+  "scope": "Editable session source files; no claim of physical output measurement",
+  "referenceInputSha256": "cb78b3216808587d6bae4bbe321e30749704bb68717728136dcc134cd3abbe05",
+  "generatorSha256": "3e867800c47affc30aa8692eb5ae9949200027355d1d08b4b1c9571e5442bc52",
+  "sessionCount": 48,
+  "segmentCount": 514,
+  "sourceByteCount": 58082,
+  "originalSourceHashesChecked": 40,
+  "pairedWaveformsChecked": 24,
+  "frequencyTransitionCount": 184,
+  "flatSessionCount": 8,
+  "checks": [
+    "All original PRw bytes match their recorded source hashes.",
+    "Original session durations and frequency-change start times are preserved.",
+    "Each programmed frequency transition spans 30 seconds.",
+    "All records use valid durations and sequential segment numbers.",
+    "Frequency, light levels, and audio levels are continuous between records.",
+    "All RGB frequencies are synchronized and rounded to 0.01 Hz.",
+    "Both audio carriers remain 180 Hz with red modulation and zero phase.",
+    "Red oscillator stays active, including sessions with no visible red light.",
+    "Unused white output is disabled with zero amplitude.",
+    "DC offset and duty are 127; source control flags match the validated design.",
+    "Sine/square pairs differ only in their waveform fields.",
+    "Flat sessions keep frequency, light levels, and volume constant throughout.",
+    "Main sessions start and finish at zero amplitude, with 5-second fades.",
+    "Console numbering is sequential from 001 through 048.",
+    "The PRb album uses the original Windows CRLF line-ending convention."
+  ],
+  "requiredExternalVerification": [
+    "Compile and upload with the official MindPlace Procyon Editor.",
+    "Read the device memory back and compare it with the compiled album.",
+    "Distinguish verified stored data from any actual physical-output checks."
+  ]
+}

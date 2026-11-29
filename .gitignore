@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+Rebuilt_Album/
+.procyon-studio.token
+.procyon-studio.port
+.env

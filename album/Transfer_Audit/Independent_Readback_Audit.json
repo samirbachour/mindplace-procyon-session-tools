@@ -1,0 +1,167 @@
+{
+  "archive_sha256": "b1d62ce559ab51adc25fdc1b7a13cb27064c5e52213a45cfdd2c45cc85963836",
+  "expected_archive_sha256_matches": true,
+  "archive_session_count": 48,
+  "compiler_payload_bytes": 6244,
+  "compiler_sha256": "930292e4ce2231729104d9243893d2779c4c0bd8b71efd66d70b790ff200da7f",
+  "duplicate_archive_memory_addresses": [],
+  "payload_missing_bytes": [],
+  "payload_mismatch_bytes": [],
+  "all_compiler_bytes_match_device": true,
+  "compiler_table_entry_count": 49,
+  "compiler_table_target_address": 60416,
+  "compiler_table_matches_device_addresses": true,
+  "tracker_session_count": 48,
+  "tracker_segment_count": 514,
+  "tracker_session_start_addresses_match_device": true,
+  "per_session_record_counts_match_source": true,
+  "source_order_matches_compiled_album": true,
+  "flat_sessions": [
+    {
+      "session": 41,
+      "expected_frequency_hz": 7.83,
+      "expected_word": "39DA",
+      "actual_rgb_start_end_words": [
+        "39DA",
+        "39DA",
+        "39DA",
+        "39DA",
+        "39DA",
+        "39DA"
+      ],
+      "all_six_words_match": true,
+      "first_record_bytes": 58,
+      "waveform_byte": 0,
+      "waveform_matches": true,
+      "device_memory_contains_same_full_record": true
+    },
+    {
+      "session": 42,
+      "expected_frequency_hz": 7.83,
+      "expected_word": "39DA",
+      "actual_rgb_start_end_words": [
+        "39DA",
+        "39DA",
+        "39DA",
+        "39DA",
+        "39DA",
+        "39DA"
+      ],
+      "all_six_words_match": true,
+      "first_record_bytes": 58,
+      "waveform_byte": 21,
+      "waveform_matches": true,
+      "device_memory_contains_same_full_record": true
+    },
+    {
+      "session": 43,
+      "expected_frequency_hz": 2,
+      "expected_word": "5A11",
+      "actual_rgb_start_end_words": [
+        "5A11",
+        "5A11",
+        "5A11",
+        "5A11",
+        "5A11",
+        "5A11"
+      ],
+      "all_six_words_match": true,
+      "first_record_bytes": 58,
+      "waveform_byte": 0,
+      "waveform_matches": true,
+      "device_memory_contains_same_full_record": true
+    },
+    {
+      "session": 44,
+      "expected_frequency_hz": 2,
+      "expected_word": "5A11",
+      "actual_rgb_start_end_words": [
+        "5A11",
+        "5A11",
+        "5A11",
+        "5A11",
+        "5A11",
+        "5A11"
+      ],
+      "all_six_words_match": true,
+      "first_record_bytes": 58,
+      "waveform_byte": 21,
+      "waveform_matches": true,
+      "device_memory_contains_same_full_record": true
+    },
+    {
+      "session": 45,
+      "expected_frequency_hz": 4,
+      "expected_word": "4A11",
+      "actual_rgb_start_end_words": [
+        "4A11",
+        "4A11",
+        "4A11",
+        "4A11",
+        "4A11",
+        "4A11"
+      ],
+      "all_six_words_match": true,
+      "first_record_bytes": 58,
+      "waveform_byte": 0,
+      "waveform_matches": true,
+      "device_memory_contains_same_full_record": true
+    },
+    {
+      "session": 46,
+      "expected_frequency_hz": 4,
+      "expected_word": "4A11",
+      "actual_rgb_start_end_words": [
+        "4A11",
+        "4A11",
+        "4A11",
+        "4A11",
+        "4A11",
+        "4A11"
+      ],
+      "all_six_words_match": true,
+      "first_record_bytes": 58,
+      "waveform_byte": 21,
+      "waveform_matches": true,
+      "device_memory_contains_same_full_record": true
+    },
+    {
+      "session": 47,
+      "expected_frequency_hz": 1,
+      "expected_word": "6A11",
+      "actual_rgb_start_end_words": [
+        "6A11",
+        "6A11",
+        "6A11",
+        "6A11",
+        "6A11",
+        "6A11"
+      ],
+      "all_six_words_match": true,
+      "first_record_bytes": 58,
+      "waveform_byte": 0,
+      "waveform_matches": true,
+      "device_memory_contains_same_full_record": true
+    },
+    {
+      "session": 48,
+      "expected_frequency_hz": 1,
+      "expected_word": "6A11",
+      "actual_rgb_start_end_words": [
+        "6A11",
+        "6A11",
+        "6A11",
+        "6A11",
+        "6A11",
+        "6A11"
+      ],
+      "all_six_words_match": true,
+      "first_record_bytes": 58,
+      "waveform_byte": 21,
+      "waveform_matches": true,
+      "device_memory_contains_same_full_record": true
+    }
+  ],
+  "scope": "Independent compiled-byte, session-table and fresh device-readback comparison. Frequency words are checked against established compiler encoding. This does not measure physical light/audio output.",
+  "all_checks_pass": true
+}

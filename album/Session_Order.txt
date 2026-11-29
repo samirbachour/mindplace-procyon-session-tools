@@ -1,0 +1,51 @@
+Procyon 48 Short Ramps: console session order
+000 = built-in random session
+
+001 | Sleep Through / No Wake - Sine | 60 min | red | 30-second frequency transitions
+002 | Hypnosis Wind-Down / No Wake - Sine | 45 min | red | 30-second frequency transitions
+003 | Deep Sleep / Delta Hold - Sine | 75 min | red | 30-second frequency transitions
+004 | Deep Relaxation - Sine | 30 min | green | 30-second frequency transitions
+005 | Meditation Descent - Sine | 30 min | green | 30-second frequency transitions
+006 | Hypnosis Visualization - Sine | 35 min | violet | 30-second frequency transitions
+007 | "IQ" Accelerated Learning - Sine | 35 min | gold | 30-second frequency transitions
+008 | "Memory" Study - Sine | 30 min | cyan | 30-second frequency transitions
+009 | Focus 14 Hz - Sine | 25 min | blue | 30-second frequency transitions
+010 | Creativity Alpha-Theta - Sine | 30 min | violet | 30-second frequency transitions
+011 | Power Nap / Wake Ramp - Sine | 25 min | red | 30-second frequency transitions
+012 | Morning Activation - Sine | 15 min | blue | 30-second frequency transitions
+013 | 40 Hz Experimental - Sine | 10 min | green | 30-second frequency transitions
+014 | Schumann 7.83 Hz - Sine | 30 min | green | 30-second frequency transitions
+015 | Mind Art / Kaleidoscope - Sine | 20 min | violet | 30-second frequency transitions
+016 | Silva-Style Alpha Meditation - Sine | 60 min | green | 30-second frequency transitions
+017 | "Psychic" Intuition - Experimental - Sine | 60 min | violet | 30-second frequency transitions
+018 | "Psychic" Remote Viewing - Experimental - Sine | 60 min | blue | 30-second frequency transitions
+019 | "Anti-Depression" Daytime Mood Support - Sine | 30 min | blue | 30-second frequency transitions
+020 | "Anti-Depression" Calm Reset - Sine | 30 min | green | 30-second frequency transitions
+021 | Sleep Through / No Wake - Square | 60 min | red | 30-second frequency transitions
+022 | Hypnosis Wind-Down / No Wake - Square | 45 min | red | 30-second frequency transitions
+023 | Deep Sleep / Delta Hold - Square | 75 min | red | 30-second frequency transitions
+024 | Deep Relaxation - Square | 30 min | green | 30-second frequency transitions
+025 | Meditation Descent - Square | 30 min | green | 30-second frequency transitions
+026 | Hypnosis Visualization - Square | 35 min | violet | 30-second frequency transitions
+027 | "IQ" Accelerated Learning - Square | 35 min | gold | 30-second frequency transitions
+028 | "Memory" Study - Square | 30 min | cyan | 30-second frequency transitions
+029 | Focus 14 Hz - Square | 25 min | blue | 30-second frequency transitions
+030 | Creativity Alpha-Theta - Square | 30 min | violet | 30-second frequency transitions
+031 | Power Nap / Wake Ramp - Square | 25 min | red | 30-second frequency transitions
+032 | Morning Activation - Square | 15 min | blue | 30-second frequency transitions
+033 | 40 Hz Experimental - Square | 10 min | green | 30-second frequency transitions
+034 | Schumann 7.83 Hz - Square | 30 min | green | 30-second frequency transitions
+035 | Mind Art / Kaleidoscope - Square | 20 min | violet | 30-second frequency transitions
+036 | Silva-Style Alpha Meditation - Square | 60 min | green | 30-second frequency transitions
+037 | "Psychic" Intuition - Experimental - Square | 60 min | violet | 30-second frequency transitions
+038 | "Psychic" Remote Viewing - Experimental - Square | 60 min | blue | 30-second frequency transitions
+039 | "Anti-Depression" Daytime Mood Support - Square | 30 min | blue | 30-second frequency transitions
+040 | "Anti-Depression" Calm Reset - Square | 30 min | green | 30-second frequency transitions
+041 | Flat 7.83 Hz - Sine | 30 min | green | constant 7.83 Hz
+042 | Flat 7.83 Hz - Square | 30 min | green | constant 7.83 Hz
+043 | Flat 2 Hz - Sine | 60 min | red | constant 2 Hz
+044 | Flat 2 Hz - Square | 60 min | red | constant 2 Hz
+045 | Flat 4 Hz - Sine | 60 min | red | constant 4 Hz
+046 | Flat 4 Hz - Square | 60 min | red | constant 4 Hz
+047 | Flat 1 Hz - Sine | 60 min | red | constant 1 Hz
+048 | Flat 1 Hz - Square | 60 min | red | constant 1 Hz
